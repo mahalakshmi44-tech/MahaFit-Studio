@@ -1,0 +1,6 @@
+{
+  "name": "MahaFit Studio",
+  "description": "Premium, precision-engineered fitness studio with custom training programs, professional coaches, and a interactive BMI calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
